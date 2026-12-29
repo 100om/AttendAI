@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\AttendAI.Application\AttendAI.Application.csproj" />
+    <ProjectReference Include="..\AttendAI.Infrastructure\AttendAI.Infrastructure.csproj" />
+    <ProjectReference Include="..\AttendAI.AI\AttendAI.AI.csproj" />
+    <ProjectReference Include="..\AttendAI.MCP\AttendAI.MCP.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>
